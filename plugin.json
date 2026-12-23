@@ -1,0 +1,84 @@
+{
+  "id": "vox-menu",
+  "name": "Vox Menu",
+  "version": "2.0.0",
+  "author": "DiM",
+  "description": "In-game menu for Roblox on Nightcap: voice-chat Animalese TTS, HUD stats, rejoin and server hop, autoclicker, and MIDI piano.",
+  "entry": "main.js",
+  "capabilities": [
+    "game.read",
+    "game.join",
+    "server.read",
+    "net.fetch",
+    "panels",
+    "mic.write",
+    "chat.read",
+    "input.inject",
+    "config.read",
+    "config.write",
+    "data",
+    "storage"
+  ],
+  "panel": {
+    "title": "Vox Menu",
+    "hotkey": "F8",
+    "dock": "right",
+    "keys": true
+  },
+  "preferences": [
+    {
+      "key": "tts_enabled",
+      "type": "bool",
+      "title": "Voice-chat TTS",
+      "description": "Speak sent chat messages into voice chat.",
+      "default": true,
+      "group": "TTS"
+    },
+    {
+      "key": "tts_voice",
+      "type": "choice",
+      "title": "Animalese voice",
+      "default": "normal",
+      "group": "TTS",
+      "options": [
+        { "value": "normal", "label": "Normal (Sweet)" },
+        { "value": "peppy", "label": "Peppy" },
+        { "value": "sisterly", "label": "Sisterly" },
+        { "value": "snooty", "label": "Snooty" },
+        { "value": "jock", "label": "Jock" },
+        { "value": "lazy", "label": "Lazy" },
+        { "value": "smug", "label": "Smug" },
+        { "value": "cranky", "label": "Cranky" }
+      ]
+    },
+    {
+      "key": "intercept_chat",
+      "type": "bool",
+      "title": "Intercept chat",
+      "description": "Speak via TTS without sending the text to Roblox chat.",
+      "default": false,
+      "group": "TTS"
+    },
+    {
+      "key": "hud_enabled",
+      "type": "bool",
+      "title": "Show stats HUD",
+      "description": "Show FPS, ping, and server location in a HUD panel.",
+      "default": true,
+      "group": "HUD"
+    },
+    {
+      "key": "hud_anchor",
+      "type": "choice",
+      "title": "HUD corner",
+      "default": "top-left",
+      "group": "HUD",
+      "options": [
+        { "value": "top-left", "label": "Top left" },
+        { "value": "top-right", "label": "Top right" },
+        { "value": "bottom-left", "label": "Bottom left" },
+        { "value": "bottom-right", "label": "Bottom right" }
+      ]
+    }
+  ]
+}
